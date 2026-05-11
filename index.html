@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faly Manana Nehemia | Portfolio Developpeur Web FullStack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modern-styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Écran de chargement -->
+  <div class="loader-container" id="loader">
+    <div class="loader">
+      <div class="loader-circle"></div>
+      <div class="loader-text">Chargement...</div>
+    </div>
+  </div>
+
+  <!-- Navigation moderne -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="./assets/falyTech.png" alt="FALYTECH Logo" class="logo-image">
+        <span class="logo-text">FALYTECH</span>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#profil" class="nav-link">Profil</a>
+        <a href="#experience" class="nav-link">Expérience</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#formation" class="nav-link">Formation</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Hero animée -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-text">Portfolio 2024</span>
+          <div class="badge-glow"></div>
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">RAHERINIAINA</span>
+          <span class="title-line highlight">FALY MANANA</span>
+          <span class="title-line">NEHEMIA</span>
+        </h1>
+        <div class="hero-subtitle">
+          <span id="typed-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-description">
+          Diplômé en Génie Informatique et titulaire d'un Master 1 en Télécommunications et Réseaux.
+          Spécialisé en développement web avec PHP, Laravel, JavaScript et MySQL.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">
+            <span>Me contacter</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#projets" class="btn-secondary">
+            <span>Voir mes projets</span>
+            <i class="fas fa-briefcase"></i>
+          </a>
+        </div>
+        <div class="hero-tech">
+          <div class="tech-item">PHP</div>
+          <div class="tech-item">Laravel</div>
+          <div class="tech-item">JavaScript</div>
+          <div class="tech-item">MySQL</div>
+          <div class="tech-item">Bootstrap</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-card">
+          <div class="profile-image-container">
+            <img src="./assets/profile.jpg" alt="Faly Manana Nehemia" class="profile-image">
+            <div class="profile-glow"></div>
+          </div>
+          <div class="profile-info">
+            <h3>Developpeur Web FullStack</h3>
+            <p>Mahajanga, Madagascar</p>
+            <div class="profile-status">
+              <span class="status-dot"></span>
+              <span>Disponible</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Section Profil -->
+  <section class="section" id="profil">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">À propos</div>
+        <h2 class="section-title">Profil Professionnel</h2>
+        <p class="section-subtitle">Une passion pour le développement web et les solutions innovantes</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="stat-content">
+            <h3 id="typed-profile"></h3>
+            <p>Je transforme des besoins concrets en interfaces web claires et en applications structurées</p>
+          </div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <div class="stat-content">
+            <h3>Compétences techniques</h3>
+            <ul class="skill-list">
+              <li>PHP, JavaScript, HTML5, CSS3</li>
+              <li>Frameworks : Laravel, Bootstrap5</li>
+              <li>Base de données MySQL</li>
+              <li>Réseaux : Télécommunications et réseaux</li>
+              <li>Outils : Git, GitHub, VS Code</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="stat-content">
+            <div class="year-highlight">2023</div>
+            <h3>Formation académique</h3>
+            <p>Licence en Génie Informatique + Master 1 en Télécommunications et Réseaux</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Expérience -->
+  <section class="section section-dark" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Parcours</div>
+        <h2 class="section-title">Expérience Professionnelle</h2>
+        <p class="section-subtitle">Des expériences concrètes en entreprise et administration publique</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <span class="company-badge">JCI</span>
+                <h3>Stagiaire Developpeur Web FullStack</h3>
+              </div>
+              <span class="timeline-date">Fév 2026 – Juil 2026</span>
+            </div>
+            <div class="timeline-grid">
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Développement de sites web professionnels</span>
+              </div>
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Participation à l'analyse des besoins</span>
+              </div>
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Intégration frontend avec HTML, CSS, JavaScript</span>
+              </div>
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Travail en équipe avec répartition des tâches</span>
+              </div>
+            </div>
+            <div class="project-highlight">
+              <h4>Projet phare : Site web de l'hôtel Cocolodge</h4>
+              <p>Conception et développement du site vitrine avec design moderne, responsive et optimisé mobile</p>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <span class="company-badge">Commune Urbaine de Mahajanga</span>
+                <h3>Stagiaire en Informatique</h3>
+              </div>
+              <span class="timeline-date">Avril 2023 – Août 2023</span>
+            </div>
+            <div class="timeline-grid">
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Participation aux activités informatiques</span>
+              </div>
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Développement système de gestion état civil</span>
+              </div>
+              <div class="timeline-point">
+                <i class="fas fa-check"></i>
+                <span>Analyse des besoins administratifs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Projets -->
+  <section class="section" id="projets">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Réalisations</div>
+        <h2 class="section-title">Projets Développés</h2>
+        <p class="section-subtitle">Des projets académiques et professionnels qui démontrent mon expertise</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card">
+          <div class="project-content">
+            <h3>Application de gestion d'état civil</h3>
+            <p>Projet de fin d'études : Application complète de gestion des actes avec système d'authentification et gestion des rôles.</p>
+            <div class="project-tech">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+          </div>
+          <div class="project-hover">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        <div class="project-card glass-card">
+          <div class="project-content">
+            <h3>Application de gestion de stock</h3>
+            <p>Projet académique : Système complet avec gestion des produits, entrées/sorties, interface dynamique et interactive.</p>
+            <div class="project-tech">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Laravel</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+          </div>
+          <div class="project-hover">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        <div class="project-card glass-card">
+          <div class="project-content">
+            <h3>Site web de l'hôtel Cocolodge</h3>
+            <p>Projet professionnel : Site vitrine moderne avec design responsive et optimisation mobile complète.</p>
+            <div class="project-tech">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Responsive</span>
+            </div>
+          </div>
+          <div class="project-hover">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        <div class="project-card glass-card">
+          <div class="project-content">
+            <h3>Système de gestion administrative</h3>
+            <p>Contribution au développement système de gestion des actes d'état civil pour la Commune Urbaine de Mahajanga.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Analyse</span>
+              <span class="tech-tag">Base de données</span>
+              <span class="tech-tag">Tests</span>
+            </div>
+          </div>
+          <div class="project-hover">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Formation -->
+  <section class="section section-dark" id="formation">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Éducation</div>
+        <h2 class="section-title">Parcours Académique</h2>
+        <p class="section-subtitle">Formation complète en Génie Informatique et Télécommunications</p>
+      </div>
+      <div class="education-grid">
+        <div class="education-card glass-card featured">
+          <div class="education-level">Master 1</div>
+          <h3>Télécommunications et Réseaux</h3>
+          <div class="education-details">
+            <div class="detail-item">
+              <span>Période</span>
+              <strong>2024 - 2025</strong>
+            </div>
+            <div class="detail-item">
+              <span>Établissement</span>
+              <strong>ISSTM Mahajanga</strong>
+            </div>
+            <div class="detail-item">
+              <span>Diplôme</span>
+              <strong>Master 1 en Télécommunications et Réseaux</strong>
+            </div>
+            <div class="detail-item">
+              <span>Spécialisation</span>
+              <strong>Télécommunications et réseaux</strong>
+            </div>
+          </div>
+        </div>
+        <div class="education-card glass-card">
+          <div class="education-level">Licence</div>
+          <h3>Génie Informatique</h3>
+          <div class="education-details">
+            <div class="detail-item">
+              <span>Établissement</span>
+              <strong>ISSTM Mahajanga</strong>
+            </div>
+            <div class="detail-item">
+              <span>Période</span>
+              <strong>2019 - 2023</strong>
+            </div>
+            <div class="detail-item">
+              <span>Diplôme</span>
+              <strong>Licence en Génie Informatique</strong>
+            </div>
+          </div>
+        </div>
+        <div class="education-card glass-card">
+          <div class="education-level">Baccalauréat</div>
+          <h3>Série Littéraire A2</h3>
+          <div class="education-details">
+            <div class="detail-item">
+              <span>Année</span>
+              <strong>2019</strong>
+            </div>
+            <div class="detail-item">
+              <span>Lycée</span>
+              <strong>Lycée FJKM Mangarivotra</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Compétences -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Expertise</div>
+        <h2 class="section-title">Compétences Techniques</h2>
+        <p class="section-subtitle">Maîtrise des technologies web modernes</p>
+      </div>
+      <div class="skills-container">
+        <div class="skills-category glass-card">
+          <h3>Langages & Frameworks</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>PHP / Laravel</span>
+                <span class="skill-level">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>JavaScript</span>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>HTML5 / CSS3</span>
+                <span class="skill-level">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>MySQL</span>
+                <span class="skill-level">78%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="78"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category glass-card">
+          <h3>Outils & Méthodes</h3>
+          <div class="tools-grid">
+            <div class="tool-item">Git</div>
+            <div class="tool-item">GitHub</div>
+            <div class="tool-item">VS Code</div>
+            <div class="tool-item">Responsive Design</div>
+            <div class="tool-item">Authentification sécurisée</div>
+          </div>
+        </div>
+        <div class="skills-category glass-card">
+          <h3>Langues</h3>
+          <div class="language-list">
+            <div class="language-item">
+              <span>Français</span>
+              <div class="language-level">
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+              </div>
+              <span class="level-text">Courant</span>
+            </div>
+            <div class="language-item">
+              <span>Anglais</span>
+              <div class="language-level">
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+                <div class="level-dot filled"></div>
+                <div class="level-dot"></div>
+                <div class="level-dot"></div>
+              </div>
+              <span class="level-text">Intermédiaire</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Contact</div>
+        <h2 class="section-title">Restons en Contact</h2>
+        <p class="section-subtitle">Disponible pour des opportunités professionnelles</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass-card">
+          <h3>Informations de contact</h3>
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <span>Email</span>
+                <a href="mailto:raheriniainafalymanananehemia@gmail.com">raheriniainafalymanananehemia@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <span>Téléphone</span>
+                <div class="phone-numbers">
+                  <a href="tel:+261327120360">032 71 203 60</a>
+                  <a href="tel:+261349014281">034 90 14 28</a>
+                  <a href="tel:+261338823840">033 88 23 840</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <span>Localisation</span>
+                <span>Mahajanga, Madagascar</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-share-alt"></i>
+              </div>
+              <div class="contact-details">
+                <span>Réseaux sociaux</span>
+                <div class="social-links">
+                  <a href="https://github.com/tonprofil" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                  </a>
+                  <a href="https://linkedin.com/in/tonprofil" target="_blank" rel="noopener">
+                    <i class="fab fa-linkedin"></i>
+                    LinkedIn
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-summary glass-card">
+          <div class="summary-badge">Objectif professionnel</div>
+          <h3>RAHERINIAINA FALY MANANA NEHEMIA</h3>
+          <p>
+            Développeur web junior diplômé en Génie Informatique et Master 1 en Télécommunications et Réseaux.
+            Spécialisé en PHP, Laravel, JavaScript et MySQL avec expérience pratique en entreprise.
+          </p>
+          <p>
+            Obtenir un poste de développeur web junior afin de contribuer à des projets innovants,
+            renforcer mes compétences techniques et évoluer dans un environnement professionnel international.
+          </p>
+          <div class="tech-stack">
+            <span class="stack-item">PHP / Laravel</span>
+            <span class="stack-item">JavaScript</span>
+            <span class="stack-item">MySQL</span>
+            <span class="stack-item">Bootstrap5</span>
+            <span class="stack-item available">Disponible</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="./assets/falyTech.png" alt="FALYTECH Logo" class="footer-logo-image">
+          <span class="logo-text">FALYTECH</span>
+        </div>
+        <p>&copy; 2024 Faly Manana Nehemia. Tous droits réservés.</p>
+        <div class="footer-social">
+          <a href="https://github.com/tonprofil" target="_blank" rel="noopener">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/tonprofil" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="modern-script.js"></script>
+</body>
+</html>
